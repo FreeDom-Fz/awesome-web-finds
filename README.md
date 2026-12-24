@@ -96,9 +96,11 @@ React & Tailwind CSS 组件库，提供 200+ 可直接复制粘贴的组件、�
 - 官网：<https://reactbits.dev>
 - GitHub：<https://github.com/DavidHDev/react-bits>
 
-### 11. 1178 Cards: CSS & Tailwind
+### 11. Uiverse Cards: CSS & Tailwind
 
-CSS / Tailwind 卡片组件收集。原始截图未附地址，直链待补充核实。
+Uiverse 卡片组件分类页，汇集社区贡献的开源卡片，用 CSS 或 Tailwind 编写；可按 Tailwind / CSS 筛选，每个卡片可直接复制源码。
+
+- 链接：<https://uiverse.io/cards>
 
 ---
 
