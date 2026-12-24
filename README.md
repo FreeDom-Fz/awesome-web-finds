@@ -116,11 +116,12 @@ CSS / Tailwind 卡片组件收集。原始截图未附地址，直链待补充�
 
 - 官网：<https://www.awwwards.com>
 
-### 14. CC 米饭
+### 14. CC 米饭（十年之约成员）
 
-个人技术博客，记录开发实践、AI IDE 使用、Flutter 应用与开源项目。
+十年之约成员个人博客，记录开发实践、AI IDE 使用、Flutter 应用与开源项目。
 
 - 官网：<https://world.ccrice.com>
+- 所属活动：[十年之约](https://foreverblog.cn) —— 独立博客公益长期活动，约定加入后博客十年不关站、保持更新与活力，成员博客之间互链。
 
 ### 15. Hubtown Careers
 
@@ -142,7 +143,9 @@ Framer 官方作品画廊，探索用 Framer 搭建的最佳网站。按机构�
 
 ### 18. Thrine — Free 3D Templates for Your Website
 
-免费 3D 网站模板。原始截图未附可核实的独立直链（同名旧域名已被其他内容占用），直链待补充核实。
+浏览器内运行的 3D 场景制作工具，无需 3D 或编程经验。上传 3D 模型（GLB / glTF / OBJ / FBX 等）、输入 3D 文字，或放入 SVG logo / 图标；从免费模板起步，在同一面板里调整材质、灯光、背景与动画；可导出高清图或视频，也可复制嵌入代码把可交互的 3D 场景放到自己的网站。免费起步，注册可保存项目（当前 BETA）。
+
+- 官网：<https://thrine.app>
 
 ---
 
