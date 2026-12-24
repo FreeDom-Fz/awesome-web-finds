@@ -11,6 +11,8 @@
 **个人收藏的优质网站、开源工具与 AI 设计 / 编码技能包，分类整理，附直链与简介。**<br>
 <sub>Curated websites, open-source tools and AI design / coding skills discovered around the web. Keep updating.</sub>
 
+<sub>awesome-list · resources · curated-list · web-design · design-inspiration · frontend · ui-components · ai-tools · ai-agents · agent-skills · coding-skills · prompts · react · tailwindcss · animation · threejs · claude-code · codex · vibe-coding</sub>
+
 [AI 技能包](#一ai-编码--设计技能包) · [生成工具](#二端到端生成工具) · [组件库](#三前端组件库与动画) · [灵感站点](#四灵感--提示词--榜单站点)
 
 </div>
