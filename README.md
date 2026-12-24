@@ -64,7 +64,7 @@
 | --- | --- | --- | --- |
 | 12 | **MotionSites** | 550+ 艺术指导网站 Prompt，覆盖落地页、SaaS、作品集、电商、3D 等；写明结构、字体、配色、动效，可粘贴到 Lovable / Bolt / Cursor / Claude / Codex。 | [官网](https://motionsites.org) |
 | 13 | **Awwwards** | 网站奖，全球最佳网页设计趋势与获奖作品参考榜单。 | [官网](https://www.awwwards.com) |
-| 14 | **CC 米饭**（十年之约成员） | 独立博客，记录开发实践、AI IDE 使用、Flutter 应用与开源项目；十年之约成员博客。 | [官网](https://world.ccrice.com) · [十年之约](https://foreverblog.cn) |
+| 14 | **十年之约** | 独立博客公益长期活动，约定加入后博客十年不关站、保持更新与活力，成员博客之间互链；官网记录成员加入时间、履约情况与博客大事记。 | [官网](https://foreverblog.cn) |
 | 15 | **Hubtown Careers** | 印度房地产企业招聘页面，作为落地页 / 招聘站设计案例参考。 | [链接](https://hubtown-live.netlify.app/careers/) |
 | 16 | **Framer Gallery** | Framer 官方作品画廊，按机构、电商、落地页、个人站、风格等分类浏览排版与动效灵感。 | [官网](https://www.framer.com/gallery/) |
 | 17 | **Recent**（recent.design） | 前沿网页与动效灵感画廊（原 Godly），覆盖 Web、UI、动效、平面、3D、Logo；可收藏分组、跨设备同步，另设设计师招聘板块。 | [官网](https://recent.design) |
