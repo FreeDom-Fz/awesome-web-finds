@@ -128,6 +128,22 @@ CSS / Tailwind 卡片组件收集。原始截图未附地址，直链待补充�
 
 - 链接：<https://hubtown-live.netlify.app/careers/>
 
+### 16. Framer Gallery
+
+Framer 官方作品画廊，探索用 Framer 搭建的最佳网站。按机构、博客、电商、落地页、个人站、深色、大字体、极简、动画、配色、网格等分类浏览，获取排版与动效灵感，也可提交自己的 Framer 站点。
+
+- 官网：<https://www.framer.com/gallery/>
+
+### 17. Recent（recent.design）
+
+前沿大胆的网页与动效设计灵感画廊（原 Godly），覆盖 Web、UI、动效、平面、3D、Logo 等；可像 Pinterest 一样把喜欢的作品收藏到自己的分类集合，登录后跨设备访问，另设设计师招聘板块。
+
+- 官网：<https://recent.design>
+
+### 18. Thrine — Free 3D Templates for Your Website
+
+免费 3D 网站模板。原始截图未附可核实的独立直链（同名旧域名已被其他内容占用），直链待补充核实。
+
 ---
 
 ## 收录说明
